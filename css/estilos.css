@@ -1,0 +1,298 @@
+:root{--azul:#0b1f3a;--cian:#00a8cc;--naranja:#ff7a00;--gris:#f3f6fa}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:var(--gris);color:#222}
+a{text-decoration:none;color:inherit}
+.busqueda{display:flex;align-items:center;flex:1;min-width:280px;max-width:620px;height:44px;border:2px solid var(--cian);border-radius:30px;background:#fff;padding:0 4px 0 6px}
+.busqueda select{border:none;border-right:1px solid #ddd;background:transparent;font-weight:bold;color:#444;font-size:14px;padding:0 8px;height:70%;outline:none;cursor:pointer}
+.busqueda input{flex:1;min-width:0;border:none;outline:none;font-size:15px;padding:0 12px;background:transparent}
+.busqueda input::placeholder{color:rgba(11,31,58,.5)}
+.busqueda button{width:34px;height:34px;border:none;border-radius:50%;background:var(--cian);display:flex;align-items:center;justify-content:center;cursor:pointer}
+/* BANNER */
+.banner{position:relative;overflow:hidden;color:#fff;background:linear-gradient(120deg,#07142b,#0b2a52,#00657f,#0b2a52,#07142b);background-size:300% 100%;animation:fluir 14s ease-in-out infinite alternate}
+.cinta{position:absolute;top:50%;left:0;display:flex;gap:70px;font-size:54px;opacity:.16;white-space:nowrap;animation:desplazar 45s linear infinite}
+.banner-contenido{position:relative;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;padding:36px 5%;min-height:170px}
+.marca{display:flex;align-items:center;gap:14px}
+.marca img{width:72px;height:72px;filter:drop-shadow(0 0 10px #3fe0ff99)}
+.marca b{display:block;font-size:30px}
+.marca small{color:#8fe9ff;font-size:14px}
+#contadorCarrito{background:#fff;color:var(--naranja);border-radius:50%;min-width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+.zona-busqueda{background:#fff;padding:14px 5%;display:flex;justify-content:center;box-shadow:0 2px 8px #0001}
+.zona-busqueda .busqueda{max-width:700px}
+@keyframes fluir{to{background-position:100% 0}}
+@keyframes desplazar{from{transform:translate(0,-50%)}to{transform:translate(-50%,-50%)}}
+@media(prefers-reduced-motion:reduce){.banner,.cinta{animation:none}}
+.contacto-banner{text-align:right;line-height:1.8;font-size:16px}
+.contacto-banner b{color:#8fe9ff}
+.barra-nav{background:#0b2a52;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:0 5%}
+.enlaces{display:flex;flex-wrap:wrap}
+.barra-nav a{color:#fff;font-weight:bold;padding:16px 22px}
+.enlaces a:hover{background:#ffffff1a}
+.barra-nav a.activo{background:var(--cian);color:#07142b}
+.barra-nav .carrito-btn{display:flex;align-items:center;gap:8px;background:var(--naranja);border-radius:30px;padding:9px 20px;margin:6px 0}
+/* INICIO */
+.layout{display:grid;grid-template-columns:250px 1fr;gap:20px;width:auto;max-width:none;margin:25px 20px}
+.menu-cat{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px #0002}
+.menu-cat h3{background:var(--cian);color:#fff;padding:16px}
+.menu-cat a{display:block;padding:14px 16px;border-bottom:1px solid #eee}
+.menu-cat a:hover{background:var(--gris);color:var(--cian)}
+.hero{min-height:320px;border-radius:8px;background:linear-gradient(135deg,var(--azul),var(--cian));color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:40px;gap:12px}
+.hero h1{font-size:40px}
+/* GENERAL */
+.contenedor{width:92%;max-width:1200px;margin:30px auto}
+.contenedor h1,.contenedor h2{margin-bottom:18px;color:var(--azul)}
+.boton,.tarjeta button{background:var(--cian);color:#fff;border:none;padding:11px 18px;border-radius:6px;font-weight:bold;cursor:pointer;display:inline-block}
+.boton:hover,.tarjeta button:hover:hover{background:var(--azul)}
+.rojo{background:#d62828!important}
+/* PRODUCTOS */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.tarjeta{background:#fff;border-radius:10px;padding:16px;text-align:center;box-shadow:0 2px 8px #0002;position:relative}
+.foto{aspect-ratio:1/1;width:100%;display:flex;align-items:center;justify-content:center;font-size:60px;background:#fff;border:1px solid #e3edf3;border-radius:8px;margin-bottom:10px;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:contain;display:block}
+.tarjeta small{color:var(--cian);font-weight:bold}
+.tarjeta p{font-size:14px;min-height:38px;margin:6px 0}
+.precio{display:block;font-size:20px;color:var(--azul);margin:6px 0 10px}
+.precio s{color:#888;font-size:14px;margin-right:6px}
+.etiqueta{position:absolute;top:10px;right:10px;background:var(--naranja);color:#fff;padding:3px 8px;border-radius:12px;font-size:12px;font-weight:bold}
+.menu-cat{align-self:start}
+.menu-cat button{display:block;width:100%;text-align:left;padding:14px 16px;border:none;border-bottom:1px solid #eee;background:#fff;font-size:15px;cursor:pointer}
+.menu-cat button:hover{background:var(--gris);color:var(--cian)}
+.menu-cat button.activa{background:var(--cian);color:#fff;font-weight:bold}
+.catalogo h1{color:var(--azul);margin-bottom:15px}
+.barra{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;gap:10px;flex-wrap:wrap}
+.barra select{padding:9px;border:1px solid #ccc;border-radius:6px;font-size:15px}
+/* CARRITO Y FORMULARIO */
+.item,.resumen,.factura,#formularioCompra{background:#fff;border-radius:8px;padding:18px;margin-bottom:12px;box-shadow:0 2px 8px #0002}
+.item{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.cantidad{display:flex;align-items:center;gap:10px}
+.cantidad button{width:30px;height:30px;border:none;border-radius:5px;background:var(--cian);color:#fff;cursor:pointer}
+.resumen{display:flex;gap:15px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.resumen h2{margin:0 auto 0 0}
+#formularioCompra{max-width:700px}
+#formularioCompra label{display:block;font-weight:bold;margin:14px 0 6px}
+#formularioCompra input,#formularioCompra select,#formularioCompra textarea{width:100%;padding:11px;border:1px solid #ccc;border-radius:5px;font-size:16px}
+#formularioCompra button{margin-top:18px}
+#mensajeCompra{margin-top:15px;padding:18px;border-radius:8px;background:#fff}
+#mensajeCompra.ok{border-left:6px solid #2a9d8f}
+#mensajeCompra.error{border-left:6px solid #d62828;color:#d62828}
+footer{margin-top:40px;background:var(--azul);color:#fff;text-align:center;padding:22px;font-size:14px}
+.tabla{width:100%;border-collapse:collapse;background:#fff;margin:10px 0}
+.tabla th,.tabla td{padding:10px 12px;border-bottom:1px solid #e5e9f0;text-align:left}
+.tabla th{background:var(--azul);color:#fff}
+.tabla .bajo{color:#d62828;font-weight:bold}
+.factura p{margin:4px 0}
+.tabla-scroll{overflow-x:auto}
+.tarjeta{cursor:pointer}
+.modal{position:fixed;inset:0;background:#000a;display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal-caja{background:#fff;border-radius:14px;max-width:760px;width:100%;max-height:90vh;overflow:auto;display:grid;grid-template-columns:240px 1fr;gap:22px;padding:26px;position:relative}
+.modal-foto{aspect-ratio:1/1;width:100%;align-self:start;background:#fff;border:1px solid #e3edf3;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:90px;overflow:hidden}
+.modal-foto img{width:100%;height:100%;object-fit:contain;display:block}
+.cerrar{position:absolute;top:10px;right:14px;border:none;background:none;font-size:22px;cursor:pointer}
+.modal-info h2{color:var(--azul);margin:4px 0 8px}
+.modal-info ul{margin:8px 0 14px 18px;line-height:1.7}
+.modal-info .boton:disabled{background:#999;cursor:not-allowed}
+.disp{font-weight:bold;color:#2a9d8f;margin:8px 0}
+.disp.bajo{color:#d62828}
+.panel-contacto{background:linear-gradient(135deg,#0b2a52,#00657f);border-radius:14px;padding:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:30px;color:#fff}
+.dato{background:#ffffff1a;border:1px solid #ffffff2e;border-radius:16px;padding:20px}
+.dato.ancho{grid-column:1/-1}
+.dato h3{display:flex;align-items:center;gap:12px;font-size:16px;margin-bottom:12px}
+.dato h3 span{background:var(--naranja);border-radius:10px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.dato p{line-height:1.7}
+.whatsapp{display:inline-block;margin-top:10px;background:#25d366;color:#fff;font-weight:bold;padding:10px 20px;border-radius:30px}
+/* RESPONSIVO */
+@media(max-width:800px){.modal-caja,.panel-contacto{grid-template-columns:1fr}.contacto-banner{text-align:left}.layout{grid-template-columns:1fr}.hero h1{font-size:30px}}
+
+/* FONDO ANIMADO (catálogo, inicio, ofertas y contacto): fondo blanco con dispositivos de un solo color, como el banner */
+.pagina-fondo{background:#fff}
+.pagina-fondo>header,.pagina-fondo>main,.pagina-fondo>footer,.pagina-fondo>.layout,.pagina-fondo>.contenedor{position:relative;z-index:1}
+.fondo-movil{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#fff}
+.disp-flota{position:absolute;top:0;color:#0b2a52;opacity:.3;will-change:transform;animation:subir linear infinite}
+@keyframes subir{from{transform:translateY(105vh) rotate(var(--rot))}to{transform:translateY(-120px) rotate(var(--rot))}}
+@media(prefers-reduced-motion:reduce){.disp-flota{animation:none;top:auto}}
+
+/* TARJETAS SIMÉTRICAS: precio y botón siempre alineados abajo */
+.tarjeta{display:flex;flex-direction:column;align-items:center}
+.tarjeta h3{font-size:16px}
+.tarjeta .precio{margin-top:auto;padding-top:6px}
+.tarjeta button{align-self:center}
+
+/* BANNER: logo a la izquierda, buscador al centro, contacto a la derecha */
+.banner-contenido{display:grid;grid-template-columns:1fr minmax(280px,440px) 1fr;align-items:center;gap:22px;padding:36px 3%}
+.banner-contenido .marca{justify-self:start}
+.banner-contenido .marca b{font-size:26px}
+.banner-contenido .busqueda{width:100%;max-width:none;min-width:0;justify-self:center;box-shadow:0 4px 16px #0006}
+.banner-contenido .contacto-banner{justify-self:end}
+@media(max-width:1150px){
+  .banner-contenido{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .banner-contenido .marca,.banner-contenido .contacto-banner{justify-self:center;text-align:center}
+  .banner-contenido .busqueda{max-width:560px}
+}
+
+/* MARCO DE LOS PRODUCTOS: borde del color del banner */
+.tarjeta{border:2px solid #0b2a52;transition:border-color .2s,box-shadow .2s,transform .2s}
+.tarjeta:hover{border-color:var(--cian);box-shadow:0 6px 18px #0b2a5230;transform:translateY(-2px)}
+
+/* MEDIOS DE PAGO (pie y formulario) */
+.pago{display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:62px;background:#fff;border-radius:6px;padding:0 8px;color:var(--azul)}
+.pago img{height:20px;width:auto;display:block}
+.pago img+.pago-fb{display:none}
+.pago-fb{display:inline-flex;align-items:center;gap:5px;font-style:normal;font-size:12px}
+.pago-fb svg{width:17px;height:17px;flex:none}
+.pie-pagos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-bottom:14px}
+.pie-pagos>span:first-child{font-size:13px;color:#8fe9ff;margin-right:4px}
+#opcionesPago{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.opcion-pago{margin:0!important;padding:0;border:2px solid #cfd8e3;border-radius:8px;background:#fff;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.opcion-pago .pago{height:38px;min-width:72px;background:transparent}
+.opcion-pago:hover{border-color:var(--cian)}
+.opcion-pago.elegida{border-color:var(--cian);box-shadow:0 0 0 3px #00a8cc33}
+
+/* COLORES REPRESENTATIVOS DE LOS MEDIOS DE PAGO */
+.pago-fb{color:var(--c,var(--azul));font-weight:bold}
+.pago-fb svg{width:22px;height:22px;padding:4px;border-radius:50%;background:var(--c,var(--azul));color:#fff}
+.pago-fb b{color:var(--c,var(--azul))}
+.pago{border:1.5px solid color-mix(in srgb,var(--c,#0b2a52) 35%,#fff)}
+.opcion-pago .pago{border:none}
+.opcion-pago:hover{border-color:var(--c,var(--cian))}
+.opcion-pago.elegida{border-color:var(--c,var(--cian));box-shadow:0 0 0 3px color-mix(in srgb,var(--c,#00a8cc) 25%,transparent)}
+
+/* FACTURA: ofertas y descuentos */
+.etiqueta-fac{display:inline-block;background:var(--naranja);color:#fff;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:bold;vertical-align:middle;margin-left:6px}
+.desc-fac{color:#2a9d8f;font-weight:bold}
+
+/* SESIÓN EN LA BARRA */
+.nav-der{display:flex;align-items:center;gap:6px}
+.sesion-banner .cuenta{color:#8fe9ff;font-weight:bold;padding:0 10px;font-size:14px}
+.sesion-banner .salir,.sesion-banner .entrar{padding:8px 14px;border:1.5px solid #ffffff66;border-radius:30px;font-size:14px}
+.sesion-banner .salir:hover,.sesion-banner .entrar:hover{background:#ffffff1a}
+
+/* ACCESO */
+.acc-sub{margin:-8px 0 20px;color:#44546a}
+.acc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;max-width:860px}
+.acc-card{background:#fff;border:2px solid #0b2a52;border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.acc-card.admin{border-color:var(--cian)}
+.acc-icono{font-size:42px}
+.acc-card h2{margin:0}
+.acc-card p{color:#44546a;flex-grow:0}
+.acc-card form{display:flex;flex-direction:column;gap:6px}
+.acc-card label{font-weight:bold;font-size:14px}
+.acc-card input{padding:11px;border:1px solid #bbb;border-radius:6px;font-size:15px}
+.acc-card .boton{margin-top:auto;font-size:15px}
+.acc-error{color:#d62828;min-height:18px;font-size:14px}
+
+/* PANEL DEL ADMINISTRADOR */
+.adm-resumen{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:14px}
+.adm-resumen div{background:#fff;border:2px solid #0b2a52;border-radius:10px;padding:10px 20px;text-align:center;min-width:120px}
+.adm-resumen b{display:block;font-size:26px;color:var(--azul)}
+.adm-resumen span{font-size:13px;color:#44546a}
+.adm-ayuda{background:#fff;border-left:5px solid var(--cian);padding:12px 16px;border-radius:6px;margin-bottom:22px;line-height:1.6}
+.adm-cat{margin-bottom:26px}
+.adm-card{display:grid;grid-template-columns:240px 1fr;gap:22px;background:#fff;border:2px solid #0b2a52;border-radius:12px;padding:18px;margin-bottom:14px}
+.adm-card.incluido{border-color:#2e9e55;box-shadow:0 0 0 3px #2e9e5533}
+.adm-foto{aspect-ratio:1/1;border:1px solid #e3edf3;border-radius:8px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.adm-foto img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.adm-vacia{text-align:center;font-size:48px;color:#9aa9b9}
+.adm-vacia small{display:block;font-size:13px}
+.adm-info h3{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:6px}
+.adm-estado{font-size:12px;background:#e8eef5;color:#44546a;border-radius:20px;padding:3px 10px}
+.adm-estado.ok{background:#2e9e55;color:#fff}
+.adm-specs{margin:10px 0 10px 20px;line-height:1.6;font-size:14px}
+.adm-precio{margin:6px 0;font-size:17px}
+.adm-ofertas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.chip-oferta{border:2px solid #cfd8e3;border-radius:20px;padding:6px 14px;cursor:pointer;font-size:14px;font-weight:bold}
+.chip-oferta input{display:none}
+.chip-oferta.sel{border-color:var(--naranja);background:#fff3e8;color:#c85a00}
+.adm-acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.boton.sec{background:#fff;color:var(--azul);border:2px solid var(--azul)}
+.boton.sec:hover{background:var(--azul);color:#fff}
+.boton.verde{background:#2e9e55}.boton.verde:hover{background:#237a42}
+.boton.verde[disabled]{background:#a9b6c3;cursor:not-allowed}
+.adm-aviso{margin-top:10px;font-size:14px;color:#44546a;min-height:18px}
+.adm-aviso.ok{color:#2e9e55;font-weight:bold}.adm-aviso.error{color:#d62828;font-weight:bold}
+.adm-zoom{position:fixed;inset:0;background:#000b;z-index:80;display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.adm-zoom img{max-width:min(92vw,720px);max-height:88vh;background:#fff;border-radius:10px}
+.adm-zoom button{position:absolute;top:18px;right:22px;background:#fff;border:none;border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer}
+@media(max-width:760px){.adm-card{grid-template-columns:1fr}.adm-foto{max-width:260px;margin:0 auto}}
+
+/* SESIÓN DENTRO DEL BANNER (arriba del contacto) */
+.sesion-banner{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-bottom:14px}
+.sesion-banner a{color:#fff;font-weight:bold}
+@media(max-width:1150px){.sesion-banner{justify-content:center}}
+
+/* EDICIÓN DE PRODUCTO EN EL PANEL */
+.adm-estado.edit{background:#fff3e8;color:#c85a00}
+.adm-card.editando{border-color:var(--naranja);box-shadow:0 0 0 3px #ff7a0033}
+.adm-form{display:flex;flex-direction:column;gap:6px;max-width:640px}
+.adm-form label{font-weight:bold;font-size:14px;margin-top:6px}
+.adm-form label small{font-weight:normal;color:#44546a}
+.adm-form input,.adm-form textarea{padding:10px;border:1px solid #bbb;border-radius:6px;font-size:15px;font-family:inherit}
+.adm-form input:focus,.adm-form textarea:focus{outline:2px solid var(--cian);border-color:var(--cian)}
+.adm-form textarea{resize:vertical;line-height:1.5}
+
+
+/* ===== SUB-MENÚS DE CATEGORÍAS (se abren al pasar el mouse, como en Jellini) ===== */
+.pagina-fondo>.layout{z-index:5}
+.menu-cat{position:relative;overflow:visible}
+.menu-cat h3{border-radius:8px 8px 0 0}
+.cat-item{border-bottom:1px solid #eee}
+.cat-item:last-child{border-bottom:none}
+.cat-item:last-child .cat-fila{border-radius:0 0 8px 8px;overflow:hidden}
+.cat-fila{display:flex;align-items:stretch;background:#fff}
+.menu-cat .cat-fila>a,.menu-cat .cat-fila>button{flex:1;border-bottom:none}
+.cat-flecha{display:flex;align-items:center;padding:0 16px;font-size:24px;line-height:1;color:var(--azul);cursor:pointer;user-select:none}
+.cat-item:hover .cat-fila>:not(.activa){background:var(--gris);color:var(--cian)}
+.cat-fila:has(.activa) .cat-flecha{background:var(--cian);color:#fff}
+.submenu{position:absolute;left:100%;top:0;width:400px;padding-left:20px;display:none;z-index:40}
+.cat-item:hover>.submenu,.cat-item:focus-within>.submenu{display:block}
+.sub-panel{background:#fff;border-radius:8px;box-shadow:0 10px 30px #0b1f3a38;overflow:hidden;animation:sub-entra .18s ease-out}
+.sub-panel h4{background:var(--azul);color:#fff;padding:13px 18px;font-size:14px}
+.sub-panel a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid #eee;font-size:15px}
+.sub-panel a:hover{background:var(--gris);color:var(--cian)}
+.sub-nom{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sub-prec{flex:none;font-size:13px;font-weight:bold;color:var(--azul)}
+.sub-prec em{font-style:normal;background:var(--naranja);color:#fff;border-radius:10px;padding:1px 7px;margin-right:6px;font-size:11px}
+.sub-panel a.ver-todo{color:var(--naranja);font-weight:bold;border-bottom:none;justify-content:flex-start}
+@keyframes sub-entra{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@media(max-width:800px){
+  .submenu{position:static;width:auto;padding:0}
+  .sub-panel{border-radius:0;box-shadow:none;background:var(--gris);animation:none}
+  .cat-item:hover>.submenu,.cat-item:focus-within>.submenu{display:none}
+  .cat-item.abierto>.submenu{display:block}
+}
+
+/* ===== BANNER DE INICIO CON IMAGEN EN MOVIMIENTO ===== */
+.hero{position:relative;overflow:hidden;min-height:380px;background:linear-gradient(135deg,#0b1f3a,#0a5f7e 55%,#00a8cc);background-size:180% 180%;animation:hero-fluir 12s ease-in-out infinite alternate}
+.hero-texto{position:relative;z-index:2;max-width:52%;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.hero-escena{--tam:clamp(240px,27vw,360px);position:absolute;right:3%;top:50%;width:var(--tam);height:var(--tam);transform:translateY(-50%);z-index:1}
+.escena-brillo{position:absolute;inset:14%;border-radius:50%;background:radial-gradient(circle,#7df3ff99,#00a8cc00 70%);animation:pulso 3.5s ease-in-out infinite}
+.escena-aro{position:absolute;inset:23px;border-radius:50%;border:2px dashed #ffffff55;animation:girar 40s linear infinite}
+.orbita{position:absolute;inset:0;animation:girar 26s linear infinite}
+.orbita span{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;transform:rotate(var(--a)) translateX(calc(var(--tam)/2 - 23px)) rotate(calc(var(--a) * -1))}
+.orbita i{display:flex;width:100%;height:100%;align-items:center;justify-content:center;font-style:normal;font-size:22px;background:#ffffff26;border:1px solid #ffffff66;border-radius:50%;animation:girar 26s linear infinite reverse}
+.escena-centro{position:absolute;inset:27%;animation:flotar 4.5s ease-in-out infinite}
+.escena-tarjeta{position:absolute;inset:0;background:#fff;border-radius:22px;box-shadow:0 14px 34px #0006;overflow:hidden}
+.escena-tarjeta img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;opacity:0;animation:cambiar 12s infinite}
+.escena-chip{position:absolute;background:#fff;color:var(--azul);font-weight:bold;font-size:13px;padding:7px 12px;border-radius:20px;box-shadow:0 6px 16px #0004;animation:flotar 5s ease-in-out infinite}
+.chip-a{top:4%;left:-6%}
+.chip-b{bottom:6%;right:-2%;animation-delay:-2.5s}
+@keyframes hero-fluir{from{background-position:0 0}to{background-position:100% 100%}}
+@keyframes girar{to{transform:rotate(360deg)}}
+@keyframes pulso{0%,100%{opacity:.55;transform:scale(.92)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes flotar{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes cambiar{0%{opacity:0;transform:scale(.88)}4%{opacity:1;transform:scale(1)}25%{opacity:1;transform:scale(1)}29%,100%{opacity:0;transform:scale(1.06)}}
+@media(max-width:1000px){
+  .hero-texto{max-width:none}
+  .hero-escena{position:relative;right:auto;top:auto;transform:none;margin:18px auto 0}
+  .chip-a{left:0}.chip-b{right:0}
+}
+@media(max-width:500px){.hero-escena{--tam:220px}}
+@media(prefers-reduced-motion:reduce){
+  .hero,.escena-brillo,.escena-aro,.orbita,.orbita i,.escena-centro,.escena-chip{animation:none}
+  .escena-tarjeta img:first-child{opacity:1}
+}
+
+/* ===== OFERTAS Y DESCUENTOS ===== */
+.promo-oferta{background:linear-gradient(90deg,#fff3e8,#fff);border-left:5px solid var(--naranja);padding:10px 14px;border-radius:6px;margin:-6px 0 14px;color:#7a3a00}
+.chips-ofertas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip-desc{border:2px solid #cfd8e3;background:#fff;border-radius:20px;padding:6px 16px;font-weight:bold;font-size:14px;cursor:pointer;color:var(--azul);transition:border-color .15s}
+.chip-desc:hover{border-color:var(--naranja)}
+.chip-desc.sel{background:var(--naranja);border-color:var(--naranja);color:#fff}

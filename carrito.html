@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AJ Tech Store Oeste - Carrito</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header id="encabezado"></header>
+<main class="contenedor">
+  <h1>Mi carrito</h1>
+  <div id="carritoContenido"></div>
+  <div class="resumen">
+    <h2>Total: B/. <span id="totalCarrito">0.00</span></h2>
+    <button onclick="vaciarCarrito()" class="boton rojo">Vaciar carrito</button>
+    <a href="#formulario" class="boton">Continuar compra</a>
+  </div>
+  <section id="seccionCompra">
+    <h2 id="formulario">Datos para la compra</h2>
+    <form id="formularioCompra">
+    <label for="nombre">Nombre completo</label>
+    <input type="text" id="nombre" required placeholder="Ingrese su nombre">
+    <label for="cedula">Cédula</label>
+    <input type="text" id="cedula" required placeholder="8-123-456">
+    <label for="correo">Correo electrónico</label>
+    <input type="email" id="correo" required placeholder="ejemplo@correo.com">
+    <label for="telefono">Teléfono</label>
+    <input type="tel" id="telefono" required placeholder="6000-0000">
+    <label for="direccion">Dirección de entrega (opcional)</label>
+    <textarea id="direccion" rows="3" placeholder="Ingrese su dirección (opcional)"></textarea>
+    <label for="entrega">Método de entrega</label>
+    <select id="entrega" required>
+      <option value="">Seleccione una opción</option>
+      <option>Retiro en tienda</option>
+      <option>Envío a domicilio</option>
+    </select>
+    <label for="metodo">Método de pago</label>
+    <select id="metodo" required>
+      <option value="">Seleccione una opción</option>
+      <option>Yappy</option>
+      <option>Nequi</option>
+      <option>Tarjeta Visa (crédito o débito)</option>
+      <option>Tarjeta Mastercard (crédito o débito)</option>
+      <option>Tarjeta Clave</option>
+      <option>Transferencia bancaria (ACH)</option>
+      <option>Efectivo contra entrega</option>
+    </select>
+    <div id="datosPago"></div>
+    <button type="submit" class="boton">Confirmar compra</button>
+  </form>
+  </section>
+  <div id="mensajeCompra"></div>
+</main>
+<footer id="pie"></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/funciones.js"></script>
+</body>
+</html>

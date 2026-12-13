@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AJ Tech Store Oeste - Inicio</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="pagina-fondo">
+<div class="fondo-movil" aria-hidden="true"></div>
+<header id="encabezado"></header>
+<div class="layout">
+  <aside class="menu-cat">
+    <h3>Nuestras Categorías</h3>
+    <a href="productos.html?cat=computacion">💻 Computación</a>
+    <a href="productos.html?cat=moviles">📱 Móviles</a>
+    <a href="productos.html?cat=audio">🎧 Audio</a>
+    <a href="productos.html?cat=perifericos">⌨️ Periféricos</a>
+    <a href="productos.html?cat=componentes">🧩 Componentes</a>
+  </aside>
+  <section class="hero">
+    <div class="hero-texto">
+      <h1>Tecnología para estudiar y trabajar</h1>
+      <p>Computadoras, celulares, audio, periféricos y componentes en Panamá Oeste.</p>
+      <a href="productos.html" class="boton">Ver productos</a>
+    </div>
+    <div class="hero-escena" aria-hidden="true">
+      <div class="escena-brillo"></div>
+      <div class="escena-aro"></div>
+      <div class="orbita">
+        <span style="--a:0deg"><i>💻</i></span><span style="--a:72deg"><i>📱</i></span><span style="--a:144deg"><i>🎧</i></span>
+        <span style="--a:216deg"><i>⌨️</i></span><span style="--a:288deg"><i>🧩</i></span>
+      </div>
+      <div class="escena-centro"><div class="escena-tarjeta">
+        <img src="imágenes/producto1.jpg" alt="" style="animation-delay:0s" onerror="this.remove()">
+        <img src="imágenes/producto12.jpg" alt="" style="animation-delay:3s" onerror="this.remove()">
+        <img src="imágenes/producto21.jpg" alt="" style="animation-delay:6s" onerror="this.remove()">
+        <img src="imágenes/producto31.jpg" alt="" style="animation-delay:9s" onerror="this.remove()">
+      </div></div>
+      <span class="escena-chip chip-a">🔥 Hasta -25%</span>
+      <span class="escena-chip chip-b">🚚 Panamá Oeste</span>
+    </div>
+  </section>
+</div>
+<section class="contenedor"><h2>Productos destacados</h2><div class="grid" id="listaDestacados"></div></section>
+<section class="contenedor" id="ofertas"><h2>🔥 Ofertas y descuentos</h2>
+  <p class="promo-oferta">🎉 <b>Nuevo: 7% de descuento</b> en productos seleccionados, además de ofertas de hasta 25%.</p>
+  <div class="chips-ofertas" id="chipsOfertas"></div>
+  <div class="grid" id="listaOfertas"></div></section>
+<footer id="pie"></footer>
+<script src="js/funciones.js"></script>
+</body>
+</html>

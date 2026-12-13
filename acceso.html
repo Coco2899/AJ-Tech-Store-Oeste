@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AJ Tech Store Oeste - Iniciar sesión</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="pagina-fondo">
+<div class="fondo-movil" aria-hidden="true"></div>
+<header id="encabezado"></header>
+<main class="contenedor">
+  <h1>Iniciar sesión</h1>
+  <p class="acc-sub">Elige cómo quieres entrar a la tienda.</p>
+  <div class="acc-grid">
+    <section class="acc-card">
+      <div class="acc-icono">👤</div>
+      <h2>Cliente</h2>
+      <p>Explora el catálogo, agrega productos al carrito y realiza tus compras.</p>
+      <button class="boton" onclick="entrarCliente()">Entrar como cliente</button>
+    </section>
+    <section class="acc-card admin">
+      <div class="acc-icono">🛡️</div>
+      <h2>Administrador</h2>
+      <form onsubmit="entrarAdmin(event)" autocomplete="off">
+        <label for="admUsuario">Usuario</label>
+        <input id="admUsuario" placeholder="Usuario" required>
+        <label for="admClave">Contraseña</label>
+        <input id="admClave" type="password" placeholder="Contraseña" required>
+        <p id="accError" class="acc-error" role="alert"></p>
+        <button class="boton">Entrar como administrador</button>
+      </form>
+    </section>
+  </div>
+</main>
+<footer id="pie"></footer>
+<script src="js/funciones.js"></script>
+<script>
+function destino(rolAdmin) {
+  const n = new URLSearchParams(location.search).get("next");
+  if (n && /^[a-z]+\.html$/.test(n) && (rolAdmin || n !== "admin.html")) return n;
+  return rolAdmin ? "admin.html" : "index.html";
+}
+function entrarCliente() {
+  localStorage.setItem("sesion", JSON.stringify({ rol: "cliente" }));
+  location.href = destino(false);
+}
+function entrarAdmin(e) {
+  e.preventDefault();
+  const u = document.getElementById("admUsuario").value.trim(), c = document.getElementById("admClave").value;
+  if (u === ADMIN_USUARIO && c === ADMIN_CLAVE) {
+    localStorage.setItem("sesion", JSON.stringify({ rol: "admin" }));
+    location.href = destino(true);
+  } else {
+    document.getElementById("accError").textContent = "Usuario o contraseña incorrectos.";
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Pon aquí logo.png y las fotos producto1.jpg ... producto50.jpg. Si falta una foto, la tienda muestra un icono.

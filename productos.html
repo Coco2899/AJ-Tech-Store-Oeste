@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AJ Tech Store Oeste - Productos</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="pagina-fondo">
+<div class="fondo-movil" aria-hidden="true"></div>
+<header id="encabezado"></header>
+<main class="layout">
+  <aside class="menu-cat" id="menuCategorias">
+    <h3>Categorías</h3>
+    <button data-cat="" onclick="filtrarCategoria('')">Todos</button>
+    <button data-cat="computacion" onclick="filtrarCategoria('computacion')">💻 Computación</button>
+    <button data-cat="moviles" onclick="filtrarCategoria('moviles')">📱 Móviles</button>
+    <button data-cat="audio" onclick="filtrarCategoria('audio')">🎧 Audio</button>
+    <button data-cat="perifericos" onclick="filtrarCategoria('perifericos')">⌨️ Periféricos</button>
+    <button data-cat="componentes" onclick="filtrarCategoria('componentes')">🧩 Componentes</button>
+  </aside>
+  <section class="catalogo">
+    <h1>Catálogo de productos</h1>
+    <div class="barra">
+      <span id="conteo"></span>
+      <label>Ordenar por
+        <select id="orden" onchange="cambiarOrden()">
+          <option value="">Predeterminado</option>
+          <option value="asc">Precio: menor a mayor</option>
+          <option value="desc">Precio: mayor a menor</option>
+        </select>
+      </label>
+    </div>
+    <div class="grid" id="listaProductos"></div>
+  </section>
+</main>
+<footer id="pie"></footer>
+<script src="js/funciones.js"></script>
+</body>
+</html>
